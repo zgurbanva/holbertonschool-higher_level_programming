@@ -1,9 +1,12 @@
 #!/usr/bin/python3
-def divisible_by_2(my_list=[]):
-    new_list = []
-    for num in my_list:
-        if num % 2 == 0:
-            new_list.append(True)
-        else:
-            new_list.append(False)
-    return new_list
+def best_score(a_dictionary):
+    if not a_dictionary:
+        return None
+    else:
+        best_value = float('-inf')
+        best_key = None
+        for key, value in a_dictionary.items():
+            if value > best_value:
+                best_value = value
+                best_key = key
+        return best_key
